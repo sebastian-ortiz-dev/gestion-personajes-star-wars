@@ -7,8 +7,8 @@ Construida con Laravel, Inertia.js, Vue 3 (Composition API) y Tailwind CSS.
 ## Información del Candidato
 
 - **Nombre:** Sebastian Ortiz.
-- **Email:** sebastian090905@gmail.com.
-- **Teléfono:** (+58) 414-325-02-36.
+- **Email:**
+- **Teléfono:** 
 
 ## Requisitos del Sistema
 
